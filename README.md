@@ -61,6 +61,12 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 
 - [Kalshi Tools & Analysis](https://github.com/Kalshi/tools-and-analysis) - Official repository with market consensus analysis tools and S&P calculator
 
+### Trading Terminals & Bots
+
+- [RivoMarkets](https://rivo.markets/) - Non-custodial prediction market terminal for Kalshi and Polymarket with live trade feeds, copy-trading bots, 15-minute crypto bots, weather bots, and live sports bots
+- [rivo-markets/kalshi-trading-bot](https://github.com/rivo-markets/kalshi-trading-bot) - Open-source TypeScript and Python starter kit for Kalshi copy bots, 15-minute crypto bots, live sports bots, and SSE streams
+- [rivo-markets/kalshi-weather-bot](https://github.com/rivo-markets/kalshi-weather-bot) - Open-source Kalshi weather bot starter across 24 US cities using live NWS station observations
+
 ### Performance Tracking
 
 - [Kalshi Dash](https://github.com/kalshi/kalshi-dash) - Open-source client-side performance tracker with:
@@ -89,6 +95,7 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 
 ### AI Agent Integrations (MCP)
 
+- [RivoMarkets Prediction Market MCP](https://github.com/rivo-markets/prediction-market-mcp) - Remote Streamable HTTP MCP server (`https://api.rivo.markets/mcp/v2`) for Kalshi and Polymarket whale trades, ranked traders, holdout backtests, and paper bots
 - [Sim.ai - Kalshi](https://sim.ai/mcp/kalshi) - MCP integration for AI agents with full trading and data access for AI workflows
 
 ### No-Code Integrations
