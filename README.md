@@ -61,6 +61,10 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 
 - [Kalshi Tools & Analysis](https://github.com/Kalshi/tools-and-analysis) - Official repository with market consensus analysis tools and S&P calculator
 
+### Automation & Bots
+
+- [Tickwise](https://tickwise.agiphi.com/) - Rule-based automation for Kalshi with free paper simulation, post-only maker orders, daily loss limits, and official Kalshi OAuth 2.0 ([open-source self-host](https://github.com/Agiphi-Inc/tickwise))
+
 ### Performance Tracking
 
 - [Kalshi Dash](https://github.com/kalshi/kalshi-dash) - Open-source client-side performance tracker with:
