@@ -33,6 +33,7 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 - [Kalshi Analytics](https://kalshianalytics.com/) - Prediction market intelligence with market trends and trading opportunities
 - [Kalshi Dash](https://github.com/kalshi/kalshi-dash) - Open-source performance tracker for Kalshi traders with PNL visualization and trading statistics
 - [Dune Analytics - Kalshi Dashboards](https://dune.com/browse/dashboards?q=kalshi) - Community-created dashboards for market analysis
+- [Press Tab](https://presstab.gg) - Kalshi and Polymarket prices for esports matches (CS2, League of Legends, Valorant, Dota 2) with live scores, streams and price history
 
 ### Multi-Platform Analytics
 
