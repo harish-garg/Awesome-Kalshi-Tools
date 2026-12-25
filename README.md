@@ -84,6 +84,7 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 - [FinFeedAPI - Prediction Markets](https://finfeed.io/api/prediction-markets) - Unified API for Kalshi, Polymarket, Myriad, and Manifold markets
 - [RapidAPI - Kalshi](https://rapidapi.com/hub?term=kalshi) - Kalshi API available through RapidAPI marketplace
 - [Kalshi Scraper (Apify)](https://apify.com/kalshi-scraper) - Automated data collection tool for Kalshi markets
+- [MatchWire](https://matchwire.win/kalshi-api/) - Matches Kalshi sports tickers to the same game on Polymarket, Predict.fun and SX Bet, with each venue's market ID, over REST, SSE and MCP. Mapping only, no prices; API key required, paid with a 14-day Starter trial
 
 ## Infrastructure & Integrations
 
