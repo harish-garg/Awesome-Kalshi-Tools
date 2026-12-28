@@ -39,7 +39,7 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 - [Polymarket Analytics](https://polymarket-analytics.com/) - Cross-platform analytics including Kalshi market tracking
 - [MetaForecast](https://metaforecast.org/) - Prediction market aggregator including Kalshi markets
 - [FinFeedAPI](https://finfeed.io/api/prediction-markets) - Unified API with Kalshi data alongside other platforms
-- - [Flow15m](https://flow15m.com/) - Real-time 15-minute crypto terminal tracking CF Benchmarks 60-second settlement averages, Kalshi quadratic fees, L2 order-book depth, and Polymarket price lag
+- [Flow15m](https://flow15m.com/) - Real-time 15-minute crypto terminal tracking CF Benchmarks 60-second settlement averages, Kalshi quadratic fees, L2 order-book depth, and Polymarket price lag
 
 
 ## API Libraries & SDKs
