@@ -90,6 +90,7 @@ Kalshi is a CFTC-regulated exchange where users can trade on event contracts. Th
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Kalshi](https://sim.ai/mcp/kalshi) - MCP integration for AI agents with full trading and data access for AI workflows
+- [TerryCalls](https://terrycalls.com/developers?utm_source=github&utm_campaign=directory) - Hosted read-only MCP server and free API for short Bitcoin Up or Down windows, including Kalshi market data and Terry's Bitcoin calls; not financial advice, and not affiliated with Polymarket or Kalshi.
 
 ### No-Code Integrations
 
